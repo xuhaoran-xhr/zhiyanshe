@@ -1,0 +1,71 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.iml
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Node / frontend / Electron
+node_modules/
+webui/node_modules/
+electron/node_modules/
+webui/dist/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build outputs / installers
+build/
+dist/
+release/
+out/
+*.spec.log
+*.exe
+*.msi
+*.dmg
+*.deb
+*.rpm
+*.AppImage
+
+# Local runtime data and secrets
+config.enc
+config_dir.json
+history.json
+usage_events.jsonl
+*.log
+logs/
+*.db
+*.sqlite
+*.sqlite3
+auth.db
+.env
+.env.*
+!.env.example
+
+# User documents / exported content
+exports/
+workspace/
+knowledge_data/
+*.doc
+*.docx
+*.pdf
+*.tex
+*.bak
+
+# Local design/reference scratch files
+login-preview/
+awesome-design-md-main/
+index(1).html
+.claude/
